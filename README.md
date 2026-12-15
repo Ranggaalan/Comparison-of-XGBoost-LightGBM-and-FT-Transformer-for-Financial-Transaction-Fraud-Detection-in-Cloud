@@ -1,4 +1,8 @@
 # Comparison-of-XGBoost-LightGBM-and-FT-Transformer-for-Financial-Transaction-Fraud-Detection-in-Cloud
+
+
+<img width="1200" height="799" alt="image" src="https://github.com/user-attachments/assets/8de22a66-6a92-4573-8434-13e55a000ef2" />
+
 Comparison of XGBoost, LightGBM, and FT-Transformer for Financial Transaction Fraud Detection in Cloud-Based Big Data
 🔍 Skalabilitas Deteksi Fraud: FT-Transformer vs LightGBM vs XGBoost
 
