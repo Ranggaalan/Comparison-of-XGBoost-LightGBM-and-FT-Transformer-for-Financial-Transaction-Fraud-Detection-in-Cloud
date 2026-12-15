@@ -32,7 +32,3 @@ Fitur: tipe transaksi, jam, log jumlah, tujuan merchant, log saldo asal dan tuju
 Anti-leakage: kolom newbalanceOrig, newbalanceDest, isFlaggedFraud, dan ID akun dibuang.
 Adil: data uji tetap (362 ribu baris) untuk semua model, subset bertingkat dan stratified, threshold dipilih dari data validasi.
 
-🚀 Menjalankan
-Buka notebook di Google Colab, pilih Runtime → T4 GPU.
-Login Kaggle (kagglehub.login()) dan ganti PROJECT_ID BigQuery dengan milik Anda.
-Run all.
