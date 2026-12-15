@@ -32,6 +32,3 @@ Adil: data uji tetap (362 ribu baris) untuk semua model, subset bertingkat dan s
 Buka notebook di Google Colab, pilih Runtime → T4 GPU.
 Login Kaggle (kagglehub.login()) dan ganti PROJECT_ID BigQuery dengan milik Anda.
 Run all.
-⚠️ Catatan
-
-Satu mesin Colab (bukan klaster Spark) dan satu seed (42). Untuk klaim yang lebih kuat, jalankan beberapa seed.
