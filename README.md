@@ -12,6 +12,9 @@ LightGBM: kualitas turun pada 6 jt (PR-AUC 0,840).
 Akurasi menyesatkan: menebak semua "normal" sudah 99,87%. Metrik utama: PR-AUC, F1, MCC.
 
 Grafik skalabilitas Kurva PR dan ROC
+<img width="1589" height="390" alt="image" src="https://github.com/user-attachments/assets/17c9b816-d612-4e59-ba81-bdfa175267cd" />
+
+<img width="1189" height="440" alt="image" src="https://github.com/user-attachments/assets/497a6ecd-7b6b-4019-a9db-8b73408c8d95" />
 
 📊 Performa (6 juta data)
 Model	PR-AUC	Precision	Recall	F1	Waktu latih
