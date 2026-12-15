@@ -21,11 +21,13 @@ Model	PR-AUC	Precision	Recall	F1	Waktu latih
 XGBoost	0,9523	0,9529	0,8205	0,8817	13,8 dtk
 FT-Transformer	0,9241	0,9619	0,7543	0,8455	329,2 dtk
 LightGBM	0,8402	0,7836	0,7970	0,7903	32,6 dtk
+
 ⚙️ Metode
 Data: Fraud Detection (Kaggle), 6.362.620 transaksi.
 Fitur: tipe transaksi, jam, log jumlah, tujuan merchant, log saldo asal dan tujuan, rasio jumlah terhadap saldo.
 Anti-leakage: kolom newbalanceOrig, newbalanceDest, isFlaggedFraud, dan ID akun dibuang.
 Adil: data uji tetap (362 ribu baris) untuk semua model, subset bertingkat dan stratified, threshold dipilih dari data validasi.
+
 🚀 Menjalankan
 Buka notebook di Google Colab, pilih Runtime → T4 GPU.
 Login Kaggle (kagglehub.login()) dan ganti PROJECT_ID BigQuery dengan milik Anda.
